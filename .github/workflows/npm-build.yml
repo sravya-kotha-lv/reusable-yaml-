@@ -5,7 +5,6 @@ on:
 
 jobs:
   npm-build:
-    name: npm-build
     runs-on: ubuntu-latest
 
     steps:
@@ -18,9 +17,7 @@ jobs:
           node-version: 20
 
       - name: Install dependencies
-        working-directory: ./front-end
         run: npm install
 
       - name: Run build
-        working-directory: ./front-end
         run: npm run build
